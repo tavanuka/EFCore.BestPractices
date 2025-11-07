@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EfCore.BestPractices", "EfCore.BestPractices\EfCore.BestPractices.csproj", "{4D02D27D-8F3B-422F-B37A-A2CF747B4DA9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Labs.NET9.AppHost", "Labs.NET9.AppHost\Labs.NET9.AppHost.csproj", "{B921CC58-72D5-428F-A1F0-2DED768161BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4D02D27D-8F3B-422F-B37A-A2CF747B4DA9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D02D27D-8F3B-422F-B37A-A2CF747B4DA9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D02D27D-8F3B-422F-B37A-A2CF747B4DA9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D02D27D-8F3B-422F-B37A-A2CF747B4DA9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B921CC58-72D5-428F-A1F0-2DED768161BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B921CC58-72D5-428F-A1F0-2DED768161BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B921CC58-72D5-428F-A1F0-2DED768161BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B921CC58-72D5-428F-A1F0-2DED768161BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
